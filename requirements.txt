@@ -1,0 +1,26 @@
+# Core Python dependencies for the analysis, notebook and dashboard
+
+Install with:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+The project also ships a workspace-local `.pylibs/` directory containing `networkx`,
+`scikit-learn`, `folium` and their dependencies, which `xm_core.py` adds to `sys.path`
+automatically. It is an offline fallback for environments where site-packages is read-only.
+The live Kafka/Spark dashboard has separate requirements documented in `dashboard/README.md`
+(`pyspark`, `kafka-python`, `fastapi`, `uvicorn`, `mysql-connector-python`, etc.).
+
+numpy
+pandas
+scipy
+matplotlib
+openpyxl
+joblib
+plotly
+dash
+jupyter
+networkx
+scikit-learn
+folium
