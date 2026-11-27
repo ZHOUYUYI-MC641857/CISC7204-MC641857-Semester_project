@@ -9,7 +9,7 @@ both dashboards are included.
 - **Archive name:** `cisc7204-Class_B-Team_02-FinalProjectArchive.zip`
 - **Project topic:** Morning tidal imbalance of shared bicycles in Xiamen (2020-12-21 to 2020-12-25, 06:00-10:00)
 - **Data source:** Zenodo record [10.5281/zenodo.17415891](https://doi.org/10.5281/zenodo.17415891), CC BY-NC 4.0
-- **GitHub repository (public):** `<TO BE PROVIDED BEFORE SUBMISSION>`
+- **GitHub repository (public):** https://github.com/ZHOUYUYI-MC641857/CISC7204-MC641857-Semester_project.git
 
 > This package merges two source folders that were developed in parallel: the analysis project
 > (`semester project code/`) and the real-time streaming dashboard (`bike/`). The two components
